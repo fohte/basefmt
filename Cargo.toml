@@ -18,23 +18,11 @@ ignore = "0.4.23"
 rayon = "1.11.0"
 serde = { version = "1.0", features = ["derive"] }
 tempfile = "3.23.0"
-<<<<<<< before updating
 toml = "0.8"
-||||||| last update
-toml = "=2.0.20"
-=======
-toml = "=2.0.21"
->>>>>>> after updating
 
 [dev-dependencies]
 indoc = "2.0.7"
-<<<<<<< before updating
-rstest = "0.26.1"
-||||||| last update
-rstest = "=0.26.1"
-=======
 rstest = "=0.28.0"
->>>>>>> after updating
 
 [lints.clippy]
 allow_attributes = "warn"
